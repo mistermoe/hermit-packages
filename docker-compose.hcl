@@ -22,7 +22,7 @@ version "2.2.2" "2.2.3" "2.3.0" "2.3.1" "2.3.2" "2.3.3" "2.3.4" "2.4.0" "2.4.1" 
         "2.33.0" "2.33.1" "2.34.0" "2.35.0" "2.35.1" "2.36.0" "2.36.1" "2.36.2" "2.37.0"
         "2.37.1" "2.37.2" "2.37.3" "2.38.1" "2.38.2" "2.39.1" "2.39.2" "2.39.3" "2.39.4"
         "2.40.0" "2.40.1" "2.40.2" "2.40.3" "5.0.0" "5.0.1" "5.0.2" "5.1.1" "5.1.3" "5.1.4"
-        "5.3.0" "5.3.1" "5.5.0" "5.5.1" "5.6.0" "5.6.1" "5.7.1" "5.7.2" {
+        "5.3.0" "5.3.1" "5.5.0" "5.5.1" "5.6.0" "5.6.1" "5.7.1" "5.7.2" "5.8.1" {
   auto-version {
     github-release = "docker/compose"
   }
@@ -506,4 +506,8 @@ sha256sums = {
   "https://github.com/docker/compose/releases/download/v5.7.2/docker-compose-linux-x86_64": "e14235d9c622c5bd57eb8adeed4a0f7308c7f3862e6812dd843f6fe27f1307cc",
   "https://github.com/docker/compose/releases/download/v5.7.2/docker-compose-linux-aarch64": "e3afd91588e494ff309fced4ad40c5fa93ababe54c1c2eeffe90865719d8d0db",
   "https://github.com/docker/compose/releases/download/v5.7.2/docker-compose-darwin-x86_64": "0c50a809f7e60de9f32cafdc24074f20249f89d415fdd3823d3e011a770a796d",
+  "https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-darwin-aarch64": "775ddf9cfad37b21a29dd83707481d3806c2a83ed2139bc5f19543857d341d81",
+  "https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-linux-aarch64": "e169103deb35aa6633a78eca0a2a0658275d573dd689a33c839c71badfa00cce",
+  "https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-darwin-x86_64": "59ddcb7f6a077b2b11b361fca4c62a1de20fd44054ec6c98188c9bb993db4fbb",
+  "https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-linux-x86_64": "cf2713394ca63900da5d00e0be12045634cea93a504e1ab2f2ae24eed7f2d359",
 }

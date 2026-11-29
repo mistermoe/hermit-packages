@@ -28,7 +28,7 @@ version "1.0.0" "1.1.0" "1.2.0" "1.3.0" "1.4.0" "1.5.0" "1.6.0" "1.7.1" "1.8.0" 
         "1.10.0" "1.10.1" "1.11.0" "1.11.1" "1.12.0" "1.12.1" "1.13.0" "1.13.1" "2.0.0" "2.0.1"
         "2.0.2" "2.1.0" "2.1.1" "2.2.0" "2.2.1" "2.2.2" "2.2.3" "2.2.4" "2.3.0" "2.4.0" "2.4.1"
         "2.4.2" "2.4.3" "2.5.0" "2.5.1" "2.5.2" "2.5.3" "2.6.0" "2.6.1" "3.0.1" "3.0.2" "3.0.3"
-        "3.0.4" "3.0.5" "3.0.6" "3.1.2" "3.1.3" "3.1.4" {
+        "3.0.4" "3.0.5" "3.0.6" "3.1.2" "3.1.3" "3.1.4" "3.1.6" {
   auto-version {
     github-release = "sigstore/cosign"
   }
@@ -179,4 +179,7 @@ sha256sums = {
   "https://github.com/sigstore/cosign/releases/download/v3.1.4/cosign-darwin-arm64": "9f9b8cd557cf2e5b3df3373a00baa005a86b02391e3e06dd0ce37b3a1533d3a4",
   "https://github.com/sigstore/cosign/releases/download/v3.1.4/cosign-darwin-amd64": "9d1e4abe2b6be279ed0d2ff706fde1ccd738747c834e3e6d44039c238867334f",
   "https://github.com/sigstore/cosign/releases/download/v3.1.4/cosign-linux-amd64": "424e2c97d0b45fd7a6b608a87f090f35633f4c23ece5f092d48bba11aaf4bbfa",
+  "https://github.com/sigstore/cosign/releases/download/v3.1.6/cosign-darwin-amd64": "a91eebd5824c1d40a2f3fb730a65f470ec0acf99e5c63dc7b79c322eeb9b5549",
+  "https://github.com/sigstore/cosign/releases/download/v3.1.6/cosign-darwin-arm64": "0ce6045c42e9f21427b3a8b70d54b130ca35cdd88a38358cc303fc6fec7366ba",
+  "https://github.com/sigstore/cosign/releases/download/v3.1.6/cosign-linux-amd64": "318a99ade4156a0c4113aa983b46c0a0830fa7896a096c63121ee47b610a94c6",
 }
