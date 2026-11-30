@@ -10,7 +10,8 @@ platform "darwin" {
 }
 
 version "2.12.0" "2.13.0" "2.14.0" "2.15.0" "2.16.0" "2.18.0" "2.19.2" "2.20.1"
-        "2.22.0" "2.23.0" "2.24.0" "2.25.0" "2.26.3" "2.27.0" "2.28.0" "2.34.0" "2.38.1" {
+        "2.22.0" "2.23.0" "2.24.0" "2.25.0" "2.26.3" "2.27.0" "2.28.0" "2.34.0" "2.38.1"
+        "2.38.3" {
   auto-version {
     github-release = "binwiederhier/ntfy"
   }
@@ -68,4 +69,7 @@ sha256sums = {
   "https://github.com/binwiederhier/ntfy/releases/download/v2.38.1/ntfy_2.38.1_darwin_all.tar.gz": "21145599d3f6ae4ca5d138820f7810fd6cd7e8e36c803a63d5f0dc19e5c1f034",
   "https://github.com/binwiederhier/ntfy/releases/download/v2.38.1/ntfy_2.38.1_linux_arm64.tar.gz": "1b9158ece3589792bf8605171df21d6d99d1608bcbddf59bb5fb7878f18e88c3",
   "https://github.com/binwiederhier/ntfy/releases/download/v2.38.1/ntfy_2.38.1_linux_amd64.tar.gz": "9727d45e5da86c3f338f0f329044485bddde76f3fbbbc3f9e695c14776f09c32",
+  "https://github.com/binwiederhier/ntfy/releases/download/v2.38.3/ntfy_2.38.3_darwin_all.tar.gz": "4ebce86421c4025f5cc5fb35cdc06b5d5f9050945ad6a94d0995e1a37f496064",
+  "https://github.com/binwiederhier/ntfy/releases/download/v2.38.3/ntfy_2.38.3_linux_arm64.tar.gz": "43b9e0b7a841210d09cefdc75dd25f5419529cdfe2677c551c2e5b6420e03ed1",
+  "https://github.com/binwiederhier/ntfy/releases/download/v2.38.3/ntfy_2.38.3_linux_amd64.tar.gz": "b47bbfb7f93f0993aa19fc0412a686f11ea350644fcea598b8c37bcae3ced9e8",
 }

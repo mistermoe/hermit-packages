@@ -8,7 +8,7 @@ version "0.33.1" "0.33.2" "0.34.0" "0.34.1" "0.35.0" "0.36.1" "0.36.2" "0.37.0"
         "0.42.1" "0.42.2" "0.43.0" "0.44.0" "0.44.1" "0.45.0" "0.46.0" "0.46.1" "0.47.0"
         "0.48.0" "0.49.0" "0.50.0" "0.50.1" "0.50.2" "0.50.3" "0.51.0" "0.51.1" "0.51.2"
         "0.52.0" "0.53.0" "0.54.0" "0.55.0" "0.55.1" "0.56.0" "0.57.0" "0.58.0" "0.58.1"
-        "0.59.1" "0.60.0" "0.61.0" "0.62.0" "0.62.1" "0.63.1" "0.64.0" {
+        "0.59.1" "0.60.0" "0.61.0" "0.62.0" "0.62.1" "0.63.1" "0.64.0" "0.66.0" {
   auto-version {
     github-release = "terraform-linters/tflint"
   }
@@ -219,4 +219,8 @@ sha256sums = {
   "https://github.com/terraform-linters/tflint/releases/download/v0.64.0/tflint_linux_amd64.zip": "cca9d13e2e1d7a2c627af60ff899a3c9b74212899416aeb96ec764d2ef954537",
   "https://github.com/terraform-linters/tflint/releases/download/v0.64.0/tflint_linux_arm64.zip": "560da89aacf59389d4eb029730dd5b109b7288096c32f2726a0d9e783a5ea8eb",
   "https://github.com/terraform-linters/tflint/releases/download/v0.64.0/tflint_darwin_amd64.zip": "0f3a9fd17526014646a2dfc3f9122f7b4161abe3d6b0f0f03f9014483ddf4d19",
+  "https://github.com/terraform-linters/tflint/releases/download/v0.66.0/tflint_linux_arm64.zip": "1105a0a5ddee7cdac7957a3475571a946b839192ea1bc0c722c6c4686001067e",
+  "https://github.com/terraform-linters/tflint/releases/download/v0.66.0/tflint_darwin_arm64.zip": "859b26af07ead7e65cee7eec9d050b2e2571dc28395b7a39191cae088cd67803",
+  "https://github.com/terraform-linters/tflint/releases/download/v0.66.0/tflint_linux_amd64.zip": "22be11cadc25cd02401e94c0ccc91aa63467debb8485c2a755d98f4c0a9d1e2e",
+  "https://github.com/terraform-linters/tflint/releases/download/v0.66.0/tflint_darwin_amd64.zip": "e2d98b60adb2602a252ee9efb036e237edf13c8fda91f4d513d3357e1a01a889",
 }
