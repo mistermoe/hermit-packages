@@ -28,7 +28,7 @@ version "1.115.0" "1.116.0" "1.117.0" "1.118.0" "1.119.0" "1.120.0" "1.121.0"
         "1.144.0" "1.145.0" "1.145.1" "1.145.2" "1.146.0" "1.147.1" "1.148.0" "1.149.0"
         "1.150.0" "1.150.1" "1.151.0" "1.152.0" "1.154.0" "1.155.2" "1.156.0" "1.157.1"
         "1.158.0" "1.159.1" "1.160.1" "1.162.1" "1.163.0" "1.164.0" "1.165.0" "1.166.2"
-        "1.168.0" "1.170.0" "1.171.0" {
+        "1.168.0" "1.170.0" "1.171.0" "1.174.1" {
   auto-version {
     github-release = "aws/aws-sam-cli"
   }
@@ -267,4 +267,8 @@ sha256sums = {
   "https://github.com/aws/aws-sam-cli/releases/download/v1.171.0/aws-sam-cli-linux-x86_64.zip": "b19a78b39458103cd196f2de36a4603397b7a2abad95a091a49b2bbeca42d8f9",
   "https://github.com/aws/aws-sam-cli/releases/download/v1.171.0/aws-sam-cli-linux-arm64.zip": "a14e69562da4ddb3d15c8ddfb84869dd401ef89af6c04cb5a9c6ea92e2def2ec",
   "https://github.com/aws/aws-sam-cli/releases/download/v1.171.0/aws-sam-cli-macos-x86_64.pkg": "43111fb8811fa75f115f910212293b1b0d7578b7a65af6daead75aba763c5409",
+  "https://github.com/aws/aws-sam-cli/releases/download/v1.174.1/aws-sam-cli-macos-x86_64.pkg": "704994cbeb517a296e0c76a67a93d2b7ab5616414bc488b6a6c66f47bafa6828",
+  "https://github.com/aws/aws-sam-cli/releases/download/v1.174.1/aws-sam-cli-linux-x86_64.zip": "34e0117b933482f4df54667af67e47fc82b087b64392304b1481442ca6da1005",
+  "https://github.com/aws/aws-sam-cli/releases/download/v1.174.1/aws-sam-cli-linux-arm64.zip": "c62d803d59146b0d4087ca7fd42501d78e0c93570296ef64363e7487d29f5d0f",
+  "https://github.com/aws/aws-sam-cli/releases/download/v1.174.1/aws-sam-cli-macos-arm64.pkg": "26e5d701c71f09a891868f93b8f2e202a1ee344814d4eef34bdbe8d05438128b",
 }
