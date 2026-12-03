@@ -20,7 +20,7 @@ version "1.19.4" "1.19.5" "1.20.0" "1.21.0" "1.21.2" "1.21.3" "1.21.5" "1.21.7"
         "1.31.0" "1.31.1" "1.32.0" "1.33.0" "1.33.2" "1.34.0" "1.35.0" "1.37.1" "1.40.0"
         "1.40.3" "1.40.7" "1.40.9" "1.42.1" "1.42.10" "1.42.14" "1.43.6" "1.43.7" "1.44.0"
         "1.44.1" "1.45.0" "1.50.1" "1.50.10" "1.50.11" "1.51.1" "1.53.0" "1.55.6" "1.55.8"
-        "1.55.9" "1.55.10" "1.55.11" {
+        "1.55.9" "1.55.10" "1.55.11" "1.55.17" {
   auto-version {
     github-release = "stripe/stripe-cli"
   }
@@ -195,4 +195,7 @@ sha256sums = {
   "https://github.com/stripe/stripe-cli/releases/download/v1.55.11/stripe_1.55.11_mac-os_arm64.tar.gz": "0b78f1bc5efb7c7b00cf5e5cddd673d674a030b68dd7a6f025ff180f67154502",
   "https://github.com/stripe/stripe-cli/releases/download/v1.55.11/stripe_1.55.11_linux_x86_64.tar.gz": "c710bdb63045ea8e4c3d218efe4c269a90a32bd807c1306a29438e54f80bcfdc",
   "https://github.com/stripe/stripe-cli/releases/download/v1.55.11/stripe_1.55.11_linux_arm64.tar.gz": "026132ef249b838734df3fa21f41d5b637101c09ccb287015f5bd12df60f38fe",
+  "https://github.com/stripe/stripe-cli/releases/download/v1.55.17/stripe_1.55.17_linux_x86_64.tar.gz": "70a049329a4e470948678403106b9dcef944702cb92dbe38ae3cda7d876c0bcd",
+  "https://github.com/stripe/stripe-cli/releases/download/v1.55.17/stripe_1.55.17_linux_arm64.tar.gz": "6b1f854aa0f469ef3abc99b255467632b73693fd52c23652a758188787c1e091",
+  "https://github.com/stripe/stripe-cli/releases/download/v1.55.17/stripe_1.55.17_mac-os_arm64.tar.gz": "e8b56a0c7193043fba8a46b50b2571c86fde598ecaed4b4d03d2f16ac6d05642",
 }
