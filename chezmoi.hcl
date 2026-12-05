@@ -5,7 +5,7 @@ source = "https://github.com/twpayne/chezmoi/releases/download/v${version}/chezm
 
 version "2.66.1" "2.67.0" "2.67.1" "2.68.0" "2.68.1" "2.69.0" "2.69.3" "2.69.4"
         "2.70.0" "2.70.1" "2.70.2" "2.70.4" "2.70.5" "2.71.0" "2.71.1" "2.72.0" "2.72.1"
-        "2.72.2" "2.73.0" "2.73.2" "2.74.0" {
+        "2.72.2" "2.73.0" "2.73.2" "2.74.0" "2.74.2" {
   auto-version {
     github-release = "twpayne/chezmoi"
   }
@@ -96,4 +96,8 @@ sha256sums = {
   "https://github.com/twpayne/chezmoi/releases/download/v2.74.0/chezmoi_2.74.0_linux_amd64.tar.gz": "1b98a567f726f41540414aea4caf912699d53e248b29ccf8369cf553657b2374",
   "https://github.com/twpayne/chezmoi/releases/download/v2.74.0/chezmoi_2.74.0_linux_arm64.tar.gz": "bf89495d1aab5e4fa0fc1ba9457837b34ee8dec9b787570f2de3e1c12a5835a5",
   "https://github.com/twpayne/chezmoi/releases/download/v2.74.0/chezmoi_2.74.0_darwin_amd64.tar.gz": "3d30cb05efae2f4a68519d6d0e8856765f2b21a0686e66498ee6d2de7707e5e6",
+  "https://github.com/twpayne/chezmoi/releases/download/v2.74.2/chezmoi_2.74.2_linux_amd64.tar.gz": "5f2024119a1860f18f2243b892dd43a79f0fefe2ebef9786ee143f4d5fd69ccb",
+  "https://github.com/twpayne/chezmoi/releases/download/v2.74.2/chezmoi_2.74.2_darwin_amd64.tar.gz": "26c75a1519bde46306a0d4232dcba3223c76683c0162b70438fc2775702dda05",
+  "https://github.com/twpayne/chezmoi/releases/download/v2.74.2/chezmoi_2.74.2_darwin_arm64.tar.gz": "fa14debabd557a9bb88a35c2950be6f5a8adf12e1c8cc26a9e0ee62fe0bdef2b",
+  "https://github.com/twpayne/chezmoi/releases/download/v2.74.2/chezmoi_2.74.2_linux_arm64.tar.gz": "bb1521dd02aff3967d61937213110e79ddd6e181e0856cf51e80dba01fda245f",
 }
