@@ -13,7 +13,7 @@ version "2.84.2" "2.84.3" "2.84.4" "2.85.0" "2.85.1" "2.85.2" "2.85.3" "2.85.4"
         "2.101.40" "2.101.42" "2.101.43" "2.101.45" "2.101.46" "2.101.47" "2.101.61" "2.101.62"
         "2.101.65" "2.101.67" "2.101.72" "2.101.75" "2.101.76" "2.101.78" "2.102.2" "2.102.6"
         "2.102.7" "2.102.9" "2.102.13" "2.102.23" "2.103.5" "2.103.8" "2.103.20" "2.103.22"
-        "2.103.30" "2.103.33" {
+        "2.103.30" "2.103.33" "2.103.37" {
   auto-version {
     github-release = "depot/cli"
   }
@@ -292,4 +292,8 @@ sha256sums = {
   "https://github.com/depot/cli/releases/download/v2.103.33/depot_2.103.33_darwin_amd64.tar.gz": "8663c336813a8046a14666b9f60c87c8fb185d730e8dd63479a8bb6d6b387357",
   "https://github.com/depot/cli/releases/download/v2.103.33/depot_2.103.33_linux_arm64.tar.gz": "e6d871a52e0bd42ca874a319fa1aa148e9fe5392f5af3b410786f8dc11165f48",
   "https://github.com/depot/cli/releases/download/v2.103.33/depot_2.103.33_linux_amd64.tar.gz": "aefc02ba61073bcadc7bc9453d7955e0c9b3f34ed33b5d66771e80efd6f8ff12",
+  "https://github.com/depot/cli/releases/download/v2.103.37/depot_2.103.37_linux_amd64.tar.gz": "60ad4cc174b15459dec7a54d21fb57e1b5111d9cb9d373db6a19bf6395369ba1",
+  "https://github.com/depot/cli/releases/download/v2.103.37/depot_2.103.37_darwin_arm64.tar.gz": "bcc544dbaf4f55abe169a5c65f3cb2335a7ebe2bbeae4f7c2d2bfd11db3ecb87",
+  "https://github.com/depot/cli/releases/download/v2.103.37/depot_2.103.37_linux_arm64.tar.gz": "db8f07256dead94713b6837bbfb14fa40f37145cb02f08674570ee86cf698397",
+  "https://github.com/depot/cli/releases/download/v2.103.37/depot_2.103.37_darwin_amd64.tar.gz": "b168167e66985291a9ac6b6380356964cd3303311cdbdca138a8568f2044cade",
 }
