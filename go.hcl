@@ -139,7 +139,7 @@ version "1.24.0" "1.24.1" "1.24.2" "1.24.3" "1.24.4" "1.24.5" "1.24.6" "1.24.7"
 // All other versions
 version "1.25.0" "1.25.1" "1.25.2" "1.25.3" "1.25.4" "1.25.5" "1.25.6" "1.25.7"
         "1.26.0" "1.26.1" "1.26.2" "1.26.3" "1.26.4" "1.26.5" "1.26.6" "1.27.0" "1.27.1"
-        "1.27.2" "1.27.3" "1.27.4" {
+        "1.27.2" "1.27.3" "1.27.4" "1.27.5" {
   auto-version {
     version-pattern = "go([^\\s]+)"
 
@@ -682,4 +682,8 @@ sha256sums = {
   "https://golang.org/dl/go1.27.4.darwin-amd64.tar.gz": "2b799377704ef12db39bd254995d5c348c9cc8d86562ca817724390e56c38f43",
   "https://golang.org/dl/go1.27.4.darwin-arm64.tar.gz": "91a44a2b8a716600ad94a4f143e156116620db8828086a6e3602291be9bd0bb4",
   "https://golang.org/dl/go1.27.4.linux-amd64.tar.gz": "7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840",
+  "https://golang.org/dl/go1.27.5.linux-arm64.tar.gz": "6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb",
+  "https://golang.org/dl/go1.27.5.darwin-amd64.tar.gz": "830cfc7aa9cac957f03908131bee2a0e0e5d5b22f1596e2b5dcdd8740e1ee597",
+  "https://golang.org/dl/go1.27.5.darwin-arm64.tar.gz": "fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d2b0",
+  "https://golang.org/dl/go1.27.5.linux-amd64.tar.gz": "174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91",
 }
