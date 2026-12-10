@@ -21,7 +21,7 @@ version "0.0.322" "0.0.323" "0.0.325" "0.0.326" "0.0.328" "0.0.329" "0.0.330"
         "0.0.470" "0.0.472" "0.0.474" "0.0.475" "0.0.478" "0.0.484" "0.0.489" "0.0.490"
         "0.0.497" "0.0.502" "0.0.503" "0.0.504" "0.0.509" "0.0.520" "0.0.522" "0.0.525"
         "0.0.532" "0.0.549" "0.0.557" "0.0.573" "0.0.587" "0.0.588" "0.0.595" "0.0.597"
-        "0.0.599" "0.0.601" {
+        "0.0.599" "0.0.601" "0.0.605" {
   auto-version {
     github-release = "namespacelabs/foundation"
   }
@@ -576,4 +576,8 @@ sha256sums = {
   "https://github.com/namespacelabs/foundation/releases/download/v0.0.601/nsc_0.0.601_darwin_arm64.tar.gz": "2770aa4560c1ae3416b9fba55e46775312266b9e22cc59d55bf2368bb7bd48cd",
   "https://github.com/namespacelabs/foundation/releases/download/v0.0.601/nsc_0.0.601_linux_amd64.tar.gz": "43065467334d893bb484150497e89ae4f53e72a24c142fdec9d89536f6f1c9d3",
   "https://github.com/namespacelabs/foundation/releases/download/v0.0.601/nsc_0.0.601_linux_arm64.tar.gz": "fe83ece267bfadcd77b8e1e22e423335b56b1f6fd1cb774dc999024aa5ed79ee",
+  "https://github.com/namespacelabs/foundation/releases/download/v0.0.605/nsc_0.0.605_darwin_amd64.tar.gz": "db77d86adf92029bf99b46b86250eeb01e1e797f2e41909a60be655c43649216",
+  "https://github.com/namespacelabs/foundation/releases/download/v0.0.605/nsc_0.0.605_darwin_arm64.tar.gz": "01af84b46080a0cea2a5921b7b5a7d691ec7527c06d1e0d2c963991a0c1df6f6",
+  "https://github.com/namespacelabs/foundation/releases/download/v0.0.605/nsc_0.0.605_linux_amd64.tar.gz": "98ba38d7b206c64794892b5290f50983ac06c96eb8dcb57f06db45bf1f84814b",
+  "https://github.com/namespacelabs/foundation/releases/download/v0.0.605/nsc_0.0.605_linux_arm64.tar.gz": "dd54a0f777f92d8da3448f04344e206516ffe6c0a187e71a23b22c05516e0595",
 }

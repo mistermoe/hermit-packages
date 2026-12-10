@@ -42,7 +42,7 @@ on "unpack" {
 
 version "1.31.0" "1.32.2" "1.33.1" "1.34.3" "1.35.0" "1.35.1" "1.37.0" "1.38.0"
         "1.41.0" "1.42.1" "1.43.0" "1.44.0" "1.46.1" "1.47.0" "1.48.2" "1.49.0" "1.53.0"
-        "1.53.1" "1.54.0" "1.54.3" "1.55.0" "1.56.0" "1.57.0" "1.58.0" "1.60.0" {
+        "1.53.1" "1.54.0" "1.54.3" "1.55.0" "1.56.0" "1.57.0" "1.58.0" "1.60.0" "1.60.1" {
   auto-version {
     github-release = "meilisearch/meilisearch"
   }
@@ -149,4 +149,8 @@ sha256sums = {
   "https://github.com/meilisearch/meilisearch/releases/download/v1.60.0/meilisearch-macos-amd64": "6f9d0703a73cdfee42699cbd310d615ccf9dae14d3e6260a0db573c79df3c9af",
   "https://github.com/meilisearch/meilisearch/releases/download/v1.60.0/meilisearch-macos-apple-silicon": "1b1664460d4b8889ff007155142cf321d33fe4a4f93793f635115d5601a41591",
   "https://github.com/meilisearch/meilisearch/releases/download/v1.60.0/meilisearch-linux-aarch64": "262ad9ec1ce5d0b6d80252aab6b154952273eb812174c4fd57908a3049c16c17",
+  "https://github.com/meilisearch/meilisearch/releases/download/v1.60.1/meilisearch-macos-apple-silicon": "e800373fab30225177a40a86196d9ec00cce4009f9c83207d4a735eec1c49c6a",
+  "https://github.com/meilisearch/meilisearch/releases/download/v1.60.1/meilisearch-macos-amd64": "cb73fb03d2ccb913f0ca4ca5f2c0fe4afbd46666cd4f8d578511caf4a8265c2d",
+  "https://github.com/meilisearch/meilisearch/releases/download/v1.60.1/meilisearch-linux-amd64": "26c0be1309175050ce9b4d86b0f7653575af77595c1c4504a9892c1d1ecf7a27",
+  "https://github.com/meilisearch/meilisearch/releases/download/v1.60.1/meilisearch-linux-aarch64": "c5a527e4b6eef3e1e31d557439388669711a4443f978899349cb50d8a47772a1",
 }
