@@ -50,7 +50,7 @@ version "2.0.2" "2.0.3" "2.0.4" "2.1.0" "2.2.0" "2.3.0" "2.3.1" "2.4.0" "2.4.1" 
         "2.50.2" "2.51.0" "2.51.1" "2.52.0" "2.53.0" "2.54.0" "2.55.0" "2.56.0" "2.56.1"
         "2.57.0" "2.58.0" "2.58.1" "2.58.2" "2.58.3" "2.58.4" "3.0.0" "3.0.1" "3.0.3" "3.1.0"
         "3.2.0" "3.2.1" "3.2.2" "3.3.3" "3.4.1" "3.4.3" "3.5.1" "3.6.0" "3.6.2" "3.7.0" "3.8.0"
-        "3.8.2" {
+        "3.8.2" "3.8.4" {
   auto-version {
     github-release = "getsentry/sentry-cli"
   }
@@ -621,4 +621,8 @@ sha256sums = {
   "https://github.com/getsentry/sentry-cli/releases/download/3.8.2/sentry-cli-Linux-aarch64": "b6e49fca868a36d20da2ada1832a0ce2f9ac7012c128207518b09d6b6c991f4d",
   "https://github.com/getsentry/sentry-cli/releases/download/3.8.2/sentry-cli-Linux-x86_64": "c958865f9d4000183509ea21b1f04925d5390de6d8d87386b9e69f2b305070c3",
   "https://github.com/getsentry/sentry-cli/releases/download/3.8.2/sentry-cli-Darwin-x86_64": "084591ee1f0a43ba8696ccde30d4a79cd9a70d0fa294c5a10143a340f8f332ff",
+  "https://github.com/getsentry/sentry-cli/releases/download/3.8.4/sentry-cli-Darwin-x86_64": "11689b71943f38ea669d53b539a6ce863eff21605e52243deca164893c04ed75",
+  "https://github.com/getsentry/sentry-cli/releases/download/3.8.4/sentry-cli-Linux-x86_64": "a5adb21837465fad4ac0b12648d2f8b82456cd55f2a80c293f6a342ee8b51374",
+  "https://github.com/getsentry/sentry-cli/releases/download/3.8.4/sentry-cli-Linux-aarch64": "9a0f5ac9a5366e7d96ba96c5bcc9af77d5680f54ebda6cf97cf130947de4e10b",
+  "https://github.com/getsentry/sentry-cli/releases/download/3.8.4/sentry-cli-Darwin-arm64": "fb14923cff95ee5192459e56169b1278bcea575817702b549d3f9c34c25e09f4",
 }

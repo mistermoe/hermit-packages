@@ -5,7 +5,7 @@ source = "https://github.com/Dicklesworthstone/beads_viewer/releases/download/v$
 sha256-source = "https://github.com/Dicklesworthstone/beads_viewer/releases/download/v${version}/checksums.txt"
 
 version "0.12.0" "0.12.1" "0.13.0" "0.14.3" "0.15.2" "0.16.0" "0.17.0" "0.17.1"
-        "0.24.1" "0.25.0" "0.25.2" "0.26.0" {
+        "0.24.1" "0.25.0" "0.25.2" "0.26.0" "0.29.1" {
   auto-version {
     github-release = "Dicklesworthstone/beads_viewer"
   }
@@ -60,4 +60,8 @@ sha256sums = {
   "https://github.com/Dicklesworthstone/beads_viewer/releases/download/v0.26.0/bv_0.26.0_linux_arm64.tar.gz": "1fa1c8234a4db6ad6c930ef8bfd8819784041ddb206c232d3103bd2f2a3f8a3f",
   "https://github.com/Dicklesworthstone/beads_viewer/releases/download/v0.26.0/bv_0.26.0_linux_amd64.tar.gz": "e9f52cda29bb074b166e7c89a3af075fa506e29734085bc4b55348b8a4aab4f1",
   "https://github.com/Dicklesworthstone/beads_viewer/releases/download/v0.26.0/bv_0.26.0_darwin_arm64.tar.gz": "3090ef0001a7d7c01dbc7882e53075f9a8b832b26659483e12d60f6e672ab2aa",
+  "https://github.com/Dicklesworthstone/beads_viewer/releases/download/v0.29.1/bv_0.29.1_darwin_arm64.tar.gz": "ab7f37418d972ca30d4160736e1f03792340dffe3b64c7a8fb02cea3e0c8617c",
+  "https://github.com/Dicklesworthstone/beads_viewer/releases/download/v0.29.1/bv_0.29.1_linux_arm64.tar.gz": "a070ae2ad47df8607cbe4337820d0fc70b9f24dda3ee5383ff37c1a675a0dde6",
+  "https://github.com/Dicklesworthstone/beads_viewer/releases/download/v0.29.1/bv_0.29.1_linux_amd64.tar.gz": "08a1098406d8f3ef81ac2b692118a8cc59e8c36b4adcf86b1e3612e27887ca4b",
+  "https://github.com/Dicklesworthstone/beads_viewer/releases/download/v0.29.1/bv_0.29.1_darwin_amd64.tar.gz": "9c43a830cb7fdc893719564a11036f5c86763cc1c18fe61794601ef66a01a184",
 }
