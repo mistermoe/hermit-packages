@@ -5,7 +5,7 @@ test = "civo --version"
 
 version "1.1.92" "1.1.93" "1.1.95" "1.1.97" "1.1.98" "1.1.99" "1.2.0" "1.2.1" "1.2.2"
         "1.2.3" "1.3.0" "1.4.0" "1.4.1" "1.4.2" "1.4.3" "1.4.4" "1.4.6" "1.4.7" "1.5.0" "1.5.1"
-        "1.5.2" "1.5.3" "1.5.4" "1.5.5" "1.6.0" "1.6.1" "1.7.0" {
+        "1.5.2" "1.5.3" "1.5.4" "1.5.5" "1.6.0" "1.6.1" "1.7.0" "1.8.0" {
   auto-version {
     github-release = "civo/cli"
   }
@@ -120,4 +120,8 @@ sha256sums = {
   "https://github.com/civo/cli/releases/download/v1.7.0/civo-1.7.0-linux-amd64.tar.gz": "41e469ac10538f6bd341e1f30b13496e36ba65f421d58699fa3d1a987dac5278",
   "https://github.com/civo/cli/releases/download/v1.7.0/civo-1.7.0-darwin-arm64.tar.gz": "0818fb19eaeac813824952a50e2ad9b9264ef2b72a6ec731ec271b0246282fc7",
   "https://github.com/civo/cli/releases/download/v1.7.0/civo-1.7.0-linux-arm64.tar.gz": "c2ae78ce3d32f5b2099c239bf3505b535253d1cc827ce8236c57c2a2fa26b477",
+  "https://github.com/civo/cli/releases/download/v1.8.0/civo-1.8.0-linux-amd64.tar.gz": "e4afcdb259b1b63d849036e27f29a10acb0dfc655c29b6b67f373de8a11417dd",
+  "https://github.com/civo/cli/releases/download/v1.8.0/civo-1.8.0-darwin-arm64.tar.gz": "2dde7d714bc1bd56041b198b903ab0367f0a1db06ba22c1c06d2fbe47d2d4871",
+  "https://github.com/civo/cli/releases/download/v1.8.0/civo-1.8.0-darwin-amd64.tar.gz": "7ff1e19747fe3391b054bf28fc7f092cc5bc575d64b5c793bbc3c14dd6fc747c",
+  "https://github.com/civo/cli/releases/download/v1.8.0/civo-1.8.0-linux-arm64.tar.gz": "eee800773d34f93a890483cef2b550c937e5eba4f9de655ec4c1aefe32b94f8d",
 }

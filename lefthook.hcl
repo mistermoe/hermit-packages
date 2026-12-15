@@ -62,7 +62,7 @@ version "1.2.1" "1.2.0" "1.1.4" "1.1.3" "1.1.2" "1.1.1" "1.1.0" "1.0.5" "1.0.4" 
         "1.13.4" "1.13.5" "1.13.6" "2.0.0" "2.0.1" "2.0.2" "2.0.3" "2.0.4" "2.0.5" "2.0.7"
         "2.0.8" "2.0.9" "2.0.11" "2.0.12" "2.0.13" "2.0.15" "2.0.16" "2.1.0" "2.1.1" "2.1.3"
         "2.1.4" "2.1.6" "2.1.8" "2.1.9" "2.1.10" "2.1.12" "2.1.14" "2.2.1" "2.2.2" "2.2.4"
-        "2.3.1" {
+        "2.3.1" "2.3.3" {
   auto-version {
     github-release = "evilmartians/lefthook"
   }
@@ -635,4 +635,8 @@ sha256sums = {
   "https://github.com/evilmartians/lefthook/releases/download/v2.3.1/lefthook_2.3.1_MacOS_arm64": "02241e2de60b2053076fc428cefcdaa9abb64351e6ec7c583f336c3f1b72c097",
   "https://github.com/evilmartians/lefthook/releases/download/v2.3.1/lefthook_2.3.1_Linux_aarch64": "c09882b5859bdb9c277a2ef3471c86a32073f2ae0a06bf4537afb7bcb9ab60e0",
   "https://github.com/evilmartians/lefthook/releases/download/v2.3.1/lefthook_2.3.1_Linux_x86_64": "1e533535a5c66244be354d853c7bea61e2de741c71f72b929b3b1beddd3350ef",
+  "https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Linux_x86_64": "4c3fe083094aac832cd739a7bc66db729d176c4094b5a6440de122634504d7d7",
+  "https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_MacOS_arm64": "4ad2e85a039f06d1d8436625575bc9e9b90ed67f527e11e0d7564e50b6579576",
+  "https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Linux_aarch64": "88f74d941442643f64d47ae88b0d7ab9bd33b96d2ebf561996cb4f2fe03b2956",
+  "https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_MacOS_x86_64": "c8f2a02abc29db4c7294d79e5753ba8863dca6cc9ee6a66756e1c219fcf87aae",
 }
