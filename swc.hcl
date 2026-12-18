@@ -90,7 +90,7 @@ version "1.3.26" "1.3.27" "1.3.28" "1.3.31" "1.3.32" "1.3.34" "1.3.35" "1.3.36"
         "1.15.7" "1.15.8" "1.15.11" "1.15.17" "1.15.24" "1.15.26" "1.15.30" "1.15.32"
         "1.15.33" "1.15.40" "1.15.41" "1.15.43" "1.15.46" "1.15.47" "1.16.0" "1.16.1" "1.16.2"
         "1.16.4-nightly-20260913.1" "1.16.13" "1.16.19-nightly-20261015.1" "1.16.20" "1.16.21" "1.16.22"
-        "1.16.30" {
+        "1.16.30" "1.16.31" {
   auto-version {
     github-release = "swc-project/swc"
   }
@@ -1313,4 +1313,8 @@ sha256sums = {
   "https://github.com/swc-project/swc/releases/download/v1.16.30/swc-darwin-x64": "cc9de7bb046b7e4c1276b6670a8cd53696042fcba2d3613a3303d9fed9a0951a",
   "https://github.com/swc-project/swc/releases/download/v1.16.30/swc-linux-arm64-musl": "b51e50501bdcb309d9742e66e66e2c1c95b934196d4758ec8c91c3761573c84b",
   "https://github.com/swc-project/swc/releases/download/v1.16.30/swc-linux-x64-musl": "13d0763eb58dbe2d9261d4982786f0d2e547bcbb24b697f494634e65b0944c71",
+  "https://github.com/swc-project/swc/releases/download/v1.16.31/swc-linux-arm64-musl": "f03158ec3c93851f1f14b4d88b8164130e80033b25b1850d92685a7ec6082b13",
+  "https://github.com/swc-project/swc/releases/download/v1.16.31/swc-linux-x64-musl": "f6661129dc8fc28ffcb353835258ae50fc58cb01e82caab7a394878d5e604da4",
+  "https://github.com/swc-project/swc/releases/download/v1.16.31/swc-darwin-x64": "6d6ff96b6cea4b21cb41ee6df84c3d36564a7570715b7ee11780c27ca1361033",
+  "https://github.com/swc-project/swc/releases/download/v1.16.31/swc-darwin-arm64": "b0fdc467f7d176c83098505917b55c158187cab63012afae5fc2c59abab12331",
 }

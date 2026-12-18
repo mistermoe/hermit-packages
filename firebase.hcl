@@ -49,7 +49,7 @@ version "11.6.0" "11.7.0" "11.8.0" "11.8.1" "11.9.0" "11.10.0" "11.11.0" "11.12.
         "14.24.0" "14.24.1" "14.24.2" "14.25.0" "14.25.1" "14.26.0" "14.27.0" "15.0.0" "15.1.0"
         "15.2.1" "15.5.1" "15.6.0" "15.8.0" "15.12.0" "15.13.0" "15.18.0" "15.19.0" "15.20.0"
         "15.22.4" "15.24.0" "15.26.0" "15.27.0" "15.28.2" "15.29.0" "15.30.0" "15.30.2"
-        "15.33.0" "15.36.0" "15.37.0" "15.38.1" "15.40.0" {
+        "15.33.0" "15.36.0" "15.37.0" "15.38.1" "15.40.0" "16.0.1" {
   auto-version {
     github-release = "firebase/firebase-tools"
   }
@@ -472,4 +472,6 @@ sha256sums = {
   "https://github.com/firebase/firebase-tools/releases/download/v15.38.1/firebase-tools-linux": "46852e021161ae0207cd880c08b21cb312747522643b14fee4126b5810803428",
   "https://github.com/firebase/firebase-tools/releases/download/v15.40.0/firebase-tools-linux": "f9d7d30c7b715a203e2cf01833c02187f2c0e0409a2d4f7a9f725b13b8b4096d",
   "https://github.com/firebase/firebase-tools/releases/download/v15.40.0/firebase-tools-macos": "f6c443fad8fc6c9c332306b1ebf58e01f45a0e50adc02f3703cb137642012f74",
+  "https://github.com/firebase/firebase-tools/releases/download/v16.0.1/firebase-tools-linux": "78207532fd321d63dece43cb0a226fb21bb507af6981f4d26b58eb1577e0d4cf",
+  "https://github.com/firebase/firebase-tools/releases/download/v16.0.1/firebase-tools-macos": "f17fa897383f5cb351eb5e8821f4815a2816a20d73b74a7c1ff1e5228ebc5522",
 }
