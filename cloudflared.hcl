@@ -31,7 +31,7 @@ version "2022.2.0" "2022.2.1" "2022.2.2" "2022.3.0" "2022.3.1" "2022.3.2" "2022.
         "2025.7.0" "2025.8.0" "2025.8.1" "2025.9.0" "2025.9.1" "2025.10.0" "2025.10.1"
         "2025.11.1" "2026.2.0" "2026.3.0" "2026.5.0" "2026.5.2" "2026.6.0" "2026.6.1" "2026.7.0"
         "2026.7.1" "2026.7.2" "2026.7.3" "2026.8.2" "2026.8.3" "2026.9.3" "2026.10.0"
-        "2026.10.1" "2026.10.7" "2026.11.2" {
+        "2026.10.1" "2026.10.7" "2026.11.2" "2026.12.2" {
   auto-version {
     github-release = "cloudflare/cloudflared"
   }
@@ -359,4 +359,7 @@ sha256sums = {
   "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-linux-arm64": "04a7b7f08bce85d56b26ffe1fdbfbb21a074495a363d16f0783c40e25b5c5281",
   "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-darwin-amd64.tgz": "6153d9ec629174882a3adbff2f7dc5a24b4f3bdd7ccc38eaa84fba26eb890311",
   "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-linux-amd64": "56f13335143ec0e22772963290683a84a04114a35ec64cbc794a4d39ff9bb8cf",
+  "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-linux-arm64": "4dcab96c353485a9b7f3919c2762f2875560553469460c821a696b6f16e2d947",
+  "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-linux-amd64": "758796d8fdea3c095a6899865e50a7a80b99d12d63a6e0e881ac14dcb1da51c2",
+  "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-darwin-amd64.tgz": "f64432dc7b116f78f70853900cc2bb2fd8bc2d9b38acd704b23dcdce2cacfa97",
 }
