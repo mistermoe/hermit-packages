@@ -18,7 +18,7 @@ platform "darwin" "arm64" {
   source = "https://github.com/norwoodj/helm-docs/releases/download/v${version}/helm-docs_${version}_Darwin_arm64.tar.gz"
 }
 
-version "1.11.0" "1.10.0" "1.11.3" "1.12.0" "1.13.0" "1.13.1" "1.14.2" {
+version "1.11.0" "1.10.0" "1.11.3" "1.12.0" "1.13.0" "1.13.1" "1.14.2" "1.16.1" {
   auto-version {
     github-release = "norwoodj/helm-docs"
   }
@@ -53,4 +53,8 @@ sha256sums = {
   "https://github.com/norwoodj/helm-docs/releases/download/v1.13.0/helm-docs_1.13.0_Linux_arm64.tar.gz": "8cfffc0339c91486e1b8afd4f1bd83cc3fa9cccb5721750f835c731a3615ba1f",
   "https://github.com/norwoodj/helm-docs/releases/download/v1.13.1/helm-docs_1.13.1_Linux_arm64.tar.gz": "4dfa9fe4f069ce5975b772ee4f43416316a6e579b1574bd640be460f553c3f71",
   "https://github.com/norwoodj/helm-docs/releases/download/v1.14.2/helm-docs_1.14.2_Linux_arm64.tar.gz": "c3787212332386dcd122debef7848feb165aa701467ae3e3442df7638f3ac4e4",
+  "https://github.com/norwoodj/helm-docs/releases/download/v1.16.1/helm-docs_1.16.1_Darwin_arm64.tar.gz": "73e4d69902c5386382d3375bd9251dc1fa84d3629e0654054bf63857b69cf982",
+  "https://github.com/norwoodj/helm-docs/releases/download/v1.16.1/helm-docs_1.16.1_Linux_x86_64.tar.gz": "cb5c16ef31b591c4cfe9c11ff164ec4df9edb9f62c479bfac32749a6af496f8a",
+  "https://github.com/norwoodj/helm-docs/releases/download/v1.16.1/helm-docs_1.16.1_Linux_arm64.tar.gz": "22775fcd3853585d6c7b34fd081212f97092f530e0f0f2a41b1b73492cae92a7",
+  "https://github.com/norwoodj/helm-docs/releases/download/v1.16.1/helm-docs_1.16.1_Darwin_x86_64.tar.gz": "1f8c9fe953ae4ea9f8819f14e645512603e19705fe428251cd00530a9a4add0b",
 }

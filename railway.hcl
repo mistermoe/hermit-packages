@@ -25,7 +25,7 @@ version "3.0.4" "3.0.5" "3.0.6" "3.0.8" "3.0.12" "3.0.13" "3.0.9" "3.0.17" "3.0.
         "4.16.1" "4.23.1" "4.27.0" "4.27.4" "4.27.5" "4.29.0" "4.30.2" "4.30.5" "4.35.0"
         "4.36.0" "4.40.2" "4.58.0" "5.23.3" "5.26.0" "5.28.1" "5.33.0" "5.45.7" "5.47.2"
         "5.49.6" "5.52.1" "5.57.2" "5.64.0" "5.68.0" "5.70.0" "5.71.0" "5.75.0" "5.76.0"
-        "5.80.5" {
+        "5.80.5" "5.91.2" {
   auto-version {
     github-release = "railwayapp/cli"
   }
@@ -324,4 +324,7 @@ sha256sums = {
   "https://github.com/railwayapp/cli/releases/download/v5.80.5/railway-v5.80.5-x86_64-unknown-linux-gnu.tar.gz": "05ce297331e777577cb9037b3cdb1beaf4b462d95978e54b6744ceec62f50a27",
   "https://github.com/railwayapp/cli/releases/download/v5.80.5/railway-v5.80.5-aarch64-apple-darwin.tar.gz": "24197ecc6725caf4b59406693d62b8619bae540ea544f7b5fba2a51d77a2666e",
   "https://github.com/railwayapp/cli/releases/download/v5.80.5/railway-v5.80.5-x86_64-apple-darwin.tar.gz": "85b9aa508d9e69153fe6446313156f5bf6ff1dfbcadf760c7c95fa5578aa09b6",
+  "https://github.com/railwayapp/cli/releases/download/v5.91.2/railway-v5.91.2-aarch64-apple-darwin.tar.gz": "c6ee6c823796161a8a8bb21fc9b576245780254dbcdfd1f8f39f1212639f6cb0",
+  "https://github.com/railwayapp/cli/releases/download/v5.91.2/railway-v5.91.2-x86_64-apple-darwin.tar.gz": "f42fa5944c9f9298196a994ce6e611879dd619dd32a3c5c59c191db67e0eb8bf",
+  "https://github.com/railwayapp/cli/releases/download/v5.91.2/railway-v5.91.2-x86_64-unknown-linux-gnu.tar.gz": "925961d6f8231cd9351165f8c7eb842675f971456fe4a062305555a231025e28",
 }
