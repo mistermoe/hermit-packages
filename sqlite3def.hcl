@@ -25,7 +25,7 @@ version "0.15.22" "0.15.23" "0.15.24" "0.15.25" "0.15.26" "0.15.27" "0.16.0" "0.
         "3.8.10" "3.8.12" "3.8.13" "3.8.14" "3.9.0" "3.9.2" "3.9.4" "3.9.5" "3.9.7" "3.9.8"
         "3.10.0" "3.10.1" "3.11.0" "3.11.1" "3.11.3" "3.11.4" "3.11.11" "3.11.12" "3.11.13"
         "3.11.14" "3.11.15" "3.11.16" "3.11.18" "3.11.19" "3.11.20" "3.11.22" "3.11.26"
-        "3.11.27" "3.11.28" "3.11.29" "3.11.30" "3.11.31" {
+        "3.11.27" "3.11.28" "3.11.29" "3.11.30" "3.11.31" "3.12.0" {
   auto-version {
     github-release = "sqldef/sqldef"
   }
@@ -620,4 +620,8 @@ sha256sums = {
   "https://github.com/sqldef/sqldef/releases/download/v3.11.31/sqlite3def_linux_amd64.tar.gz": "f39551dda7ff64bcc4052a81871c54922e821198997f46eaf51531a788ada102",
   "https://github.com/sqldef/sqldef/releases/download/v3.11.31/sqlite3def_darwin_amd64.zip": "7143afbc2376f447a1642b33898139e3e61bc82997a7f1c470a7837d3e8902b2",
   "https://github.com/sqldef/sqldef/releases/download/v3.11.31/sqlite3def_linux_arm64.tar.gz": "e5c3c9f7eabda184d55fef0f3e3d91fc79baec0a8d4345f56994414df1499dbf",
+  "https://github.com/sqldef/sqldef/releases/download/v3.12.0/sqlite3def_linux_arm64.tar.gz": "db445c527fe8c0f29a5bc1f2a7560d0cce93f53327620f08013bf18a3afbb178",
+  "https://github.com/sqldef/sqldef/releases/download/v3.12.0/sqlite3def_linux_amd64.tar.gz": "5c06e49be40d5ec36e0ef3ccbf240eda178832665ca9179d9dfa051717db785f",
+  "https://github.com/sqldef/sqldef/releases/download/v3.12.0/sqlite3def_darwin_amd64.zip": "61ec96d034f30271f43a8e016e9f8d1a459ff3f98bd6adc40a5f21a3276ba878",
+  "https://github.com/sqldef/sqldef/releases/download/v3.12.0/sqlite3def_darwin_arm64.zip": "554a24767a837b89325a93a30b1d15d092b2fa656e2eef562172dbb1a114c94e",
 }

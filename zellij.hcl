@@ -12,7 +12,8 @@ darwin {
   sha256-source = "https://github.com/zellij-org/zellij/releases/download/v${version}/zellij-${xarch}-apple-darwin.sha256sum"
 }
 
-version "0.43.1" "0.44.0" "0.44.1" "0.44.2" "0.44.3" "0.45.1" "0.46.0" "0.46.1" {
+version "0.43.1" "0.44.0" "0.44.1" "0.44.2" "0.44.3" "0.45.1" "0.46.0" "0.46.1"
+        "0.46.2" {
   auto-version {
     github-release = "zellij-org/zellij"
   }
@@ -51,4 +52,8 @@ sha256sums = {
   "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-aarch64-apple-darwin.tar.gz": "b1a5f508d9876e28bb24ae095ddea3168a74522b8ddb6b1b9f556dfd0b0f7758",
   "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-no-web-aarch64-unknown-linux-musl.tar.gz": "4f22fb5f9afe44af77f512ef19b531359158136c82098419f6281d1e13692c36",
   "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-no-web-x86_64-unknown-linux-musl.tar.gz": "9310e14d31621ff23fc14bed2244e348f72bafe6c75f2871825d0f4708fb6ce7",
+  "https://github.com/zellij-org/zellij/releases/download/v0.46.2/zellij-aarch64-apple-darwin.tar.gz": "185f57e536ac1c637cc477602a1b60f5b6353dd61b0b581c2c495f61f86b758c",
+  "https://github.com/zellij-org/zellij/releases/download/v0.46.2/zellij-x86_64-apple-darwin.tar.gz": "871ff046d8d403bc6af2c00b40ca4dcf61ba9763c97a7373c23426fd3c12928d",
+  "https://github.com/zellij-org/zellij/releases/download/v0.46.2/zellij-no-web-aarch64-unknown-linux-musl.tar.gz": "c8e1c9578514f1bc0acc63dca1263217298193e746041f1bac8116e4141d7924",
+  "https://github.com/zellij-org/zellij/releases/download/v0.46.2/zellij-no-web-x86_64-unknown-linux-musl.tar.gz": "f83936539c9045fe6766941b9247ed76d68dc779e34739cf3f0284a72874f796",
 }
