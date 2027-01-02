@@ -11,7 +11,7 @@ on "unpack" {
 
 version "0.28.0" "0.29.0" "0.30.0" "0.30.2" "0.30.3" "0.30.4" "0.30.5" "0.31.0"
         "0.32.3" "0.33.1" "0.33.2" "0.34.0" "0.34.1" "0.35.0" "0.35.3" "0.36.0" "0.36.2"
-        "0.36.4" "0.36.5" "0.36.6" "0.37.0" "0.38.0" {
+        "0.36.4" "0.36.5" "0.36.6" "0.37.0" "0.38.0" "0.39.0" {
   auto-version {
     github-release = "go-swagger/go-swagger"
   }
@@ -62,4 +62,6 @@ sha256sums = {
   "https://github.com/go-swagger/go-swagger/releases/download/v0.37.0/swagger_linux_amd64": "ea9fd1a74524ba5798fc46605818f5698095f0c507cc606e2c6479e53d7190a3",
   "https://github.com/go-swagger/go-swagger/releases/download/v0.38.0/swagger_darwin_amd64": "54595969b4175022033bdc2e6c55085f671c670f681001ad5ef5ec2076de17bc",
   "https://github.com/go-swagger/go-swagger/releases/download/v0.38.0/swagger_linux_amd64": "cd1207716bf2edaac91fa6de2a7b36102cc48f704687b7c7ff2db1b9e3c52228",
+  "https://github.com/go-swagger/go-swagger/releases/download/v0.39.0/swagger_linux_amd64": "18f2789af93fd62a2bf7fc663c56779987b5af9f63edc47884298fe3c481d77b",
+  "https://github.com/go-swagger/go-swagger/releases/download/v0.39.0/swagger_darwin_amd64": "d318f47a6381475761408dece1da27a56664f47e9cc84f6213ca0cb078ebb2cb",
 }
